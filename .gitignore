@@ -71,3 +71,6 @@ tests/
 
 # Docker history
 .isaac-lab-docker-history
+
+# Pre-built image tarball (too large for git)
+*.tar.gz
